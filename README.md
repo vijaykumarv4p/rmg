@@ -1,6 +1,6 @@
 # rmg
 
-This repository is set up as a React project using Vite.
+React project scaffolded with Vite and organized with a feature-based architecture.
 
 ## Getting started
 
@@ -27,3 +27,7 @@ This repository is set up as a React project using Vite.
    ```bash
    npm run preview
    ```
+
+## Project architecture
+
+See [ARCHITECTURE.md](./ARCHITECTURE.md) for project structure and conventions.
